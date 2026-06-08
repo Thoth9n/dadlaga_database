@@ -1,0 +1,185 @@
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f5f7fb;
+    -fx-text-fill: #1f2937;
+}
+
+.tab-pane {
+    -fx-background-color: #f5f7fb;
+}
+
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #e8edf5;
+    -fx-border-color: transparent transparent #d7deea transparent;
+}
+
+.tab {
+    -fx-background-color: transparent;
+    -fx-padding: 7 14 7 14;
+}
+
+.tab:selected {
+    -fx-background-color: white;
+    -fx-background-radius: 8 8 0 0;
+    -fx-border-color: #4f8cff;
+    -fx-border-width: 0 0 3 0;
+}
+
+.tab .tab-label {
+    -fx-text-fill: #1f2937;
+    -fx-font-weight: 600;
+}
+
+.split-pane,
+.anchor-pane {
+    -fx-background-color: #f5f7fb;
+}
+
+.split-pane-divider {
+    -fx-background-color: #dce3ee;
+    -fx-padding: 0 1 0 1;
+}
+
+.label {
+    -fx-text-fill: #243044;
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #0f172a;
+}
+
+.text-field,
+.combo-box,
+.date-picker {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #cfd8e6;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 6 8 6 8;
+}
+
+.text-field:focused,
+.combo-box:focused,
+.date-picker:focused {
+    -fx-border-color: #4f8cff;
+    -fx-effect: dropshadow(gaussian, rgba(79, 140, 255, 0.25), 8, 0.2, 0, 0);
+}
+
+.button {
+    -fx-background-color: #eef2f7;
+    -fx-text-fill: #243044;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #cfd8e6;
+    -fx-padding: 7 14 7 14;
+    -fx-cursor: hand;
+    -fx-font-weight: 600;
+}
+
+.button:hover {
+    -fx-background-color: #e1e8f3;
+}
+
+.primary-button,
+#btnAddBook,
+#btnAddMember,
+#btnRentBook {
+    -fx-background-color: #2563eb;
+    -fx-border-color: #2563eb;
+    -fx-text-fill: white;
+}
+
+.primary-button:hover,
+#btnAddBook:hover,
+#btnAddMember:hover,
+#btnRentBook:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+#btnReturnBook {
+    -fx-background-color: #10b981;
+    -fx-border-color: #10b981;
+    -fx-text-fill: white;
+}
+
+#btnReturnBook:hover {
+    -fx-background-color: #059669;
+}
+
+#btnDeleteBook,
+#btnDeleteMember,
+#btnDeleteRent {
+    -fx-background-color: #ef4444;
+    -fx-border-color: #ef4444;
+    -fx-text-fill: white;
+}
+
+#btnDeleteBook:hover,
+#btnDeleteMember:hover,
+#btnDeleteRent:hover {
+    -fx-background-color: #dc2626;
+}
+
+.secondary-button {
+    -fx-background-color: #f1f5f9;
+    -fx-border-color: #cbd5e1;
+    -fx-text-fill: #334155;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #e2e8f0;
+}
+
+.radio-button {
+    -fx-text-fill: #243044;
+    -fx-font-weight: 600;
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #d7deea;
+    -fx-border-radius: 10;
+    -fx-padding: 0;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #edf2f8;
+    -fx-background-radius: 10 10 0 0;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 34px;
+    -fx-border-color: transparent transparent #d7deea transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #111827;
+    -fx-font-weight: 700;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #eef2f7 transparent;
+    -fx-cell-size: 32px;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #fbfdff;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #dbeafe;
+    -fx-text-background-color: #0f172a;
+}
+
+.table-cell {
+    -fx-text-fill: #1f2937;
+    -fx-padding: 6 8 6 8;
+}

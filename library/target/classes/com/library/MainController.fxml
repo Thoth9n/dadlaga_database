@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<TabPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="800.0" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.library.controllers.MainController">
+  <tabs>
+    <Tab text="Номын сан">
+         <content>
+            <AnchorPane prefHeight="471.0" prefWidth="905.0">
+               <children>
+                  <SplitPane dividerPositions="0.34956183057448875" prefHeight="471.0" prefWidth="800.0">
+                     <items>
+                        <AnchorPane prefHeight="470.0" prefWidth="634.0">
+                           <children>
+                              <VBox layoutX="-2.0" layoutY="-1.0" prefHeight="470.0" prefWidth="261.0" spacing="10.0">
+                                 <padding>
+                                    <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                 </padding>
+                                 <children>
+                                    <Label styleClass="section-title" text="Номын бүртгэл">
+                                       <font>
+                                          <Font name="System Bold" size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label text="Номын нэр:" />
+                                    <TextField fx:id="txtBookName" />
+                                    <Label text="Зохиолч:" />
+                                    <TextField fx:id="txtAuthor" />
+                                    <Label text="ISBN:" />
+                                    <TextField fx:id="txtIsbn" />
+                                    <Label text="Тоо ширхэг:" />
+                                    <TextField fx:id="txtQuantity" />
+                                    <Button fx:id="btnAddBook" mnemonicParsing="false" onAction="#onAddBookClick" text="Нэмэх" />
+                                    <Button fx:id="btnDeleteBook" mnemonicParsing="false" onAction="#onDeleteBookClick" text="Устгах" />
+                                 </children>
+                                 <opaqueInsets>
+                                    <Insets />
+                                 </opaqueInsets>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane prefHeight="200.0" prefWidth="200.0">
+                           <children>
+                              <VBox layoutY="-1.0" prefHeight="471.0" prefWidth="531.0" spacing="10.0">
+                                 <padding>
+                                    <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                 </padding>
+                                 <children>
+                                    <HBox minHeight="-Infinity" minWidth="-Infinity" prefHeight="64.0" prefWidth="502.0" spacing="10.0">
+                                       <padding>
+                                          <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                       </padding>
+                                       <children>
+                                          <Label text="Хайх:" />
+                                          <TextField fx:id="txtBookSearch" HBox.hgrow="ALWAYS" />
+                                       </children>
+                                    </HBox>
+                                    <HBox prefHeight="378.0" prefWidth="501.0" VBox.vgrow="ALWAYS">
+                                       <children>
+                                          <TableView fx:id="tableBook" prefHeight="350.0" prefWidth="534.0" HBox.hgrow="ALWAYS">
+                                            <columns>
+                                              <TableColumn fx:id="colId" prefWidth="28.000060260295868" text="ID" />
+                                              <TableColumn fx:id="colTitle" prefWidth="170.39990997314453" text="Номын нэр" />
+                                                <TableColumn fx:id="colAuthor" prefWidth="128.7999725341797" text="Зохиолч" />
+                                                <TableColumn fx:id="colIsbn" prefWidth="68.00006103515625" text="ISBN" />
+                                                <TableColumn fx:id="colQuantity" minWidth="3.199951171875" prefWidth="50.40008544921875" text="Хэмжээ" />
+                                                <TableColumn fx:id="colAvailableQty" maxWidth="190.39999389648438" prefWidth="55.999969482421875" text="Үлдсэн" />
+                                            </columns>
+                                          </TableView>
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                     </items>
+                  </SplitPane>
+               </children>
+            </AnchorPane>
+         </content>
+    </Tab>
+    <Tab text="Уншигчид">
+      <content>
+        <AnchorPane prefHeight="482.0" prefWidth="808.0">
+               <children>
+                  <SplitPane dividerPositions="0.33" prefHeight="471.0" prefWidth="800.0">
+                    <items>
+                      <AnchorPane prefHeight="470.0" prefWidth="423.0">
+                           <children>
+                              <VBox layoutX="-2.0" layoutY="-1.0" prefHeight="470.0" prefWidth="261.0" spacing="10.0">
+                                 <children>
+                                    <Label styleClass="section-title" text="Уншигчийн бүртгэл">
+                                       <font>
+                                          <Font name="System Bold" size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label text="Уншигчийн овог:" />
+                                    <TextField fx:id="txtMemberSurname" />
+                                    <Label text="Нэр:" />
+                                    <TextField fx:id="txtMemberName" />
+                                    <Label text="Утас:" />
+                                    <TextField fx:id="txtMemberPhone" />
+                                    <Label text="Email: " />
+                                    <TextField fx:id="txtMemberEmail" />
+                                    <Button fx:id="btnAddMember" mnemonicParsing="false" onAction="#onAddMemberClick" text="Нэмэх" />
+                                    <Button fx:id="btnDeleteMember" mnemonicParsing="false" onAction="#onDeleteMemberClick" text="Устгах" />
+                                 </children>
+                                 <padding>
+                                    <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                 </padding>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                      <AnchorPane prefHeight="200.0" prefWidth="200.0">
+                           <children>
+                              <VBox layoutY="-1.0" prefHeight="471.0" prefWidth="531.0" spacing="10.0">
+                                 <children>
+                                    <HBox minHeight="-Infinity" minWidth="-Infinity" prefHeight="64.0" prefWidth="502.0" spacing="10.0">
+                                       <padding>
+                                          <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                       </padding>
+                                       <children>
+                                          <Label text="Хайх:" />
+                                          <TextField fx:id="txtMemberSearch" HBox.hgrow="ALWAYS" />
+                                       </children>
+                                    </HBox>
+                                    <HBox prefHeight="378.0" prefWidth="501.0" VBox.vgrow="ALWAYS">
+                                       <children>
+                                          <TableView fx:id="tableMember" prefHeight="350.0" prefWidth="534.0" HBox.hgrow="ALWAYS">
+                                             <columns>
+                                                <TableColumn fx:id="colId1" prefWidth="28.000060260295868" text="ID" />
+                                                <TableColumn fx:id="colSurname" prefWidth="82.39990997314453" text="Овог" />
+                                                <TableColumn fx:id="colName" prefWidth="96.0" text="Нэр" />
+                                                <TableColumn fx:id="colPhone" prefWidth="75.99996948242188" text="Утас" />
+                                                <TableColumn fx:id="colEmail" minWidth="3.199951171875" prefWidth="105.5999755859375" text="Email" />
+                                                <TableColumn fx:id="colDate" maxWidth="190.39999389648438" prefWidth="131.199951171875" text="Огноо" />
+                                             </columns>
+                                          </TableView>
+                                       </children>
+                                    </HBox>
+                                 </children>
+                                 <padding>
+                                    <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                 </padding>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                    </items>
+                     <opaqueInsets>
+                        <Insets />
+                     </opaqueInsets>
+                  </SplitPane>
+               </children></AnchorPane>
+      </content>
+    </Tab>
+      <Tab text="Түрээсийн бүртэл">
+         <content>
+            <AnchorPane prefHeight="482.0" prefWidth="808.0">
+               <children>
+                  <VBox prefHeight="472.0" prefWidth="800.0" spacing="15.0">
+                     <padding>
+                        <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                     </padding>
+                     <children>
+                        <HBox prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+                           <padding>
+                              <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                           </padding>
+                           <children>
+                              <Button fx:id="btnRentBook" mnemonicParsing="false" onAction="#onRentBookClick" text="Түрээслэх" />
+                              <Button fx:id="btnReturnBook" mnemonicParsing="false" onAction="#onReturnBookClick" text="Буцаах" />
+                              <Button fx:id="btnDeleteRent" mnemonicParsing="false" onAction="#onDeleteRentClick" text="Устгах" />
+                              <RadioButton fx:id="radioAll" mnemonicParsing="false" text="Бүгд">
+                                 <toggleGroup>
+                                    <ToggleGroup fx:id="filterGroup" />
+                                 </toggleGroup>
+                              </RadioButton>
+                              <RadioButton fx:id="radioOverdue" mnemonicParsing="false" text="Хугацаа хэтэрсэн" toggleGroup="$filterGroup" />
+                           </children>
+                        </HBox>
+                        <TableView fx:id="colRental" prefHeight="338.0" prefWidth="770.0" VBox.vgrow="ALWAYS">
+                          <columns>
+                            <TableColumn fx:id="colRentalId" prefWidth="48.00002974271774" text="ID" />
+                            <TableColumn fx:id="colRentMemberName" prefWidth="147.20001602172852" text="Уншигчийн нэр" />
+                              <TableColumn fx:id="colRentBookTitle" prefWidth="111.19999694824219" text="Номын нэр" />
+                              <TableColumn fx:id="colRentDate" prefWidth="113.60003662109375" text="Түрээсэлсэн өдөр" />
+                              <TableColumn fx:id="colReturnDate" minWidth="0.0" prefWidth="123.99993896484375" text="Буцаах өдөр" />
+                              <TableColumn fx:id="colReturnDate1" minWidth="0.0" prefWidth="147.20001220703125" text="Буцаасан өдөр" />
+                              <TableColumn fx:id="colRentalStatus" minWidth="0.0" prefWidth="74.39996337890625" text="Төлөв" />
+                          </columns>
+                        </TableView>
+                     </children>
+                  </VBox>
+               </children>
+            </AnchorPane>
+         </content>
+      </Tab>
+  </tabs>
+</TabPane>
